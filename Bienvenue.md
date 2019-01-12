@@ -18,7 +18,7 @@ Pour cela les issues sont groupées en milestones.
 
 Les principaux composants disponibles pour créer vos écrans.
 
-- [[<Auth>|composant-auth]]
+- [`<Auth>`]()
 
 ## Ressources externes
 
