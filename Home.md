@@ -1,5 +1,4 @@
-# Bienvenue !
-
+Bienvenue !
 Cette documentation contient tout ce qu’il vous faut savoir pour travailler et
 contribuer à ce projet.
 
@@ -20,7 +19,7 @@ Pour cela les issues sont groupées en milestones.
 
 Les principaux composants disponibles pour créer vos écrans.
 
-- [`<Auth>`]()
+- [`<Auth>`](https://github.com/lachouettecoop/souscriptions/wiki/-Auth-)
 
 ## Ressources externes
 
