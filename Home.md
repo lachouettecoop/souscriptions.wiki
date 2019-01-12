@@ -27,6 +27,12 @@ Les principaux composants disponibles pour créer vos écrans.
 
 Quelques liens et projets pour inspiration / documentation additionnelle.
 
+### Styles
+
+- https://rebassjs.org/getting-started
+- http://clrs.cc/
+- https://github.com/lachouettecoop/souscriptions/blob/master/src/LCCTheme.js#L4
+
 ### Authentification Node
 
 - https://github.com/auth0/express-jwt
