@@ -13,6 +13,8 @@ Voici les prochaines choses à réaliser. Nous essayons le passage par les issue
 Pour cela les issues sont groupées en milestones.
 
 * [ ] _(En cours)_ [0.1 — MVP](https://github.com/lachouettecoop/souscriptions/milestone/1)
+  * En tant que Chouettos ayant adhéré à l’association, je peux me connecter à l’application avec mes identifiants actuels. Il m’est alors proposé de préremplir mes informations de souscription, et je peux modifier celles-ci tant que le BdM ne les a pas validé.
+  * En tant que membre autorisé du BdM, je peux voir les informations saisies afin de les valider et homogénéïser. Une fois les informations valides, je peux bloquer leur édition par le Chouettos.
 * [ ] [0.2 — Promotion et suivi](https://github.com/lachouettecoop/souscriptions/milestone/2)
 
 ## Composants
