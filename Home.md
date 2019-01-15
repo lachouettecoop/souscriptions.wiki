@@ -9,6 +9,7 @@ contribuer à ce projet.
 ## TODO
 
 Voici les prochaines choses à réaliser. Nous essayons le passage par les issues Github pour ce qui est lié au travail détaillé sur le projet.
+Une spécification complémentaire est disponible sur https://docs.google.com/spreadsheets/d/1og5tSN0T0ya20d342HWWzJqciM83ro5o3ATLGI0n1LE/edit#gid=1870166901
 
 Pour cela les issues sont groupées en milestones.
 
